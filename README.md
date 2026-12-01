@@ -18,7 +18,17 @@ A simple web application to manage income and expenses.
 - Docker
 - Docker Compose
 
-## Run with Docker Compose
+## Deployment
+The application was deployed on Ubuntu 24.04 using Docker on Killercoda.
 
-```bash
-docker compose up --build -d
+## Build and Run
+- Build: `docker-compose build`
+- Run: `docker-compose up -d`
+
+## Application Access
+The application runs on port 5000.
+
+## Test Results
+- Total Income: $5000
+- Total Expenses: $200
+- Total Balance: $4800
