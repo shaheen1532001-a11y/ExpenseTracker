@@ -1,14 +1,11 @@
 # Expense Tracker
 
-A simple web application to manage income and expenses.
+A simple Flask web application to manage income and expenses.
 
 ## Features
-- Add income transactions
-- Add expense transactions
+- Add income and expense transactions
 - Delete transactions
-- View total income
-- View total expenses
-- Calculate total balance
+- View total income, expenses, and balance
 - Store transactions using SQLite
 
 ## Technologies
@@ -18,17 +15,27 @@ A simple web application to manage income and expenses.
 - Docker
 - Docker Compose
 
-## Deployment
-The application was deployed on Ubuntu 24.04 using Docker on Killercoda.
+## Deployment Environment
+- Platform: iximiuz Labs (temporary Ubuntu playground)
+- Operating System: Ubuntu 26.04
+- Docker version: 29.1.3
+- Application port: 5000
 
-## Build and Run
-- Build: `docker-compose build`
-- Run: `docker-compose up -d`
+## Deployment Steps
+1. Update package lists: `sudo apt update`
+2. Install Git and Docker: `sudo apt install -y git docker.io`
+3. Start Docker: `sudo service docker start`
+4. Clone the repository: `git clone https://github.com/shaheen1532001-a11y/ExpenseTracker.git`
+5. Enter project directory: `cd ExpenseTracker`
+6. Build image: `sudo docker build -t expense-tracker .`
+7. Run container: `sudo docker run -d --name expense-tracker -p 5000:5000 --restart unless-stopped expense-tracker`
 
-## Application Access
-The application runs on port 5000.
+## Production URL
+https://6b0ef7c148d54312baa3139d-2d7af8.node-eu-d241.iximiuz.com/
 
-## Test Results
-- Total Income: $5000
-- Total Expenses: $200
-- Total Balance: $4800
+The URL is temporary and available only while the iximiuz Labs playground is running.
+
+## Verification
+- Container status: Running
+- Port mapping: `5000:5000`
+- Application response: `curl http://localhost:5000`
